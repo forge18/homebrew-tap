@@ -1,28 +1,28 @@
 class FarsiteWeb < Formula
   desc "Token-efficient browser automation CLI for AI agents"
   homepage "https://forge18.github.io/farsite/"
-  version "0.9.0"
+  version "0.9.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/forge18/farsite/releases/download/farsite-web-v#{version}/farsite-web-aarch64-apple-darwin.tar.gz"
-      sha256 "4a758641e36841b8cd621a8f1c76615c768d463793da7003dc272592f287b16f"
+      sha256 "2e70efed3411b1848aa64b0f0cb18c64cd2170a0f9189f50b7775d1b73f355a7"
     end
     on_intel do
       url "https://github.com/forge18/farsite/releases/download/farsite-web-v#{version}/farsite-web-x86_64-apple-darwin.tar.gz"
-      sha256 "babd434a1de6fb6008418c2021d68e8209685907b2eeff9d16b220aa3ad2be0a"
+      sha256 "e7abcdd9d57bb90eb09a0b1bf93cfb7396f2e0e83f9174e651aaf9fcb9abe854"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/forge18/farsite/releases/download/farsite-web-v#{version}/farsite-web-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "cdfa69dfa0f30ea99ad9ecb00041d3c12ccbc39ad64ffdde4fedde04457a3448"
+      sha256 "f3e42e806e4076974eecaa8184f7c2476872c0c898651d446f959fa07ead6052"
     end
     on_intel do
       url "https://github.com/forge18/farsite/releases/download/farsite-web-v#{version}/farsite-web-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "62e4bcaf2a84c27ac6b881c82618a2440e19b4670825ed5f15878841630c6567"
+      sha256 "20ded9b3cedd33c13f1067e0b19b559b508beaa37ccd87b80aada602e2996e10"
     end
   end
 
